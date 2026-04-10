@@ -1,0 +1,40 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Less Rare Glow Squid Resources",
+    "description": "Resource pack for Less Rare Glow Squid addon",
+    "uuid": "2c6db6f1-5d9f-436b-829a-6a4c2c4fd980",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      10
+    ]
+  },
+  "modules": [
+    {
+      "description": "My Resource Pack",
+      "type": "resources",
+      "uuid": "a3190194-5559-45d4-9486-7d829be8f025",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "af87d4f9-ad68-491f-a23d-4e491a5124bd",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
