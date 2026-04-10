@@ -2,41 +2,17 @@
   "format_version": 2,
   "header": {
     "name": "Less Rare Glow Squid",
-    "description": "Makes glow squids spawn with similar conditions and rates as normal squids",
+    "description": "Makes glow squids spawn like normal squids",
     "uuid": "af87d4f9-ad68-491f-a23d-4e491a5124bd",
-    "version": [
-      1,
-      0,
-      0
-    ],
-    "min_engine_version": [
-      1,
-      26,
-      10
-    ]
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
   },
   "modules": [
     {
-      "description": "Script resources",
-      "language": "javascript",
-      "type": "script",
+      "description": "Glow squid spawn rule override",
+      "type": "data",
       "uuid": "fd860e70-1315-486a-b497-bb4702c64553",
-      "version": [
-        1,
-        0,
-        0
-      ],
-      "entry": "scripts/main.js"
-    }
-  ],
-  "dependencies": [
-    {
-      "module_name": "@minecraft/server",
-      "version": [
-        2,
-        6,
-        0
-      ]
+      "version": [1, 0, 0]
     }
   ]
 }
